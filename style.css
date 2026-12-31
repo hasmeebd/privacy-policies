@@ -1,0 +1,15 @@
+:root { --bg: #ffffff; --text: #1b1c1f; --muted: #5d5f66; --line: #e2e2de; --accent: #1a62d6; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg: #17181b; --text: #ececea; --muted: #a2a4aa; --line: #34363c; --accent: #6ea6ff; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 "Segoe UI", system-ui, sans-serif; overflow-wrap: break-word; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 4px; }
+h2 { font-size: 19px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+p, li { margin: 0 0 10px; }
+ul { padding-left: 22px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+code { font-family: Consolas, monospace; font-size: 14px; }
+.muted { color: var(--muted); }
+.apps { list-style: none; padding: 0; margin: 28px 0; border-top: 1px solid var(--line); }
+.apps li { margin: 0; border-bottom: 1px solid var(--line); }
+.apps a { display: block; padding: 14px 0; }
